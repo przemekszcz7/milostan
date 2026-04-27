@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-cutesy: "Mountains of Christmas", serif;
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-cafe-cream: #FFFBF0;
+  --color-cafe-brown-dark: #5D4037;
+  --color-cafe-brown-soft: #8D6E63;
+  --color-cafe-blue-soft: #B3E5FC;
+  --color-cafe-blue-accent: #81D4FA;
+  --color-cafe-latte: #EFEBE9;
+}
+
+@layer base {
+  body {
+    @apply bg-cafe-cream text-cafe-brown-dark font-sans;
+  }
+}
+
+.font-cutesy {
+  font-family: var(--font-cutesy);
+}
+
+.bubble-card {
+  @apply bg-white/60 backdrop-blur-sm border-4 border-cafe-blue-soft/30 rounded-[3rem] shadow-xl shadow-cafe-brown-dark/5;
+}
+
+.section-padding {
+  @apply py-20 px-8 md:px-16 lg:px-32;
+}
+
+.btn-bubble {
+  @apply px-10 py-5 rounded-full text-sm uppercase tracking-widest font-bold transition-all duration-300 scale-100 hover:scale-105 active:scale-95 shadow-lg;
+}
