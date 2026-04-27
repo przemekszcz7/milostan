@@ -64,7 +64,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen selection:bg-cafe-blue-soft selection:text-cafe-brown-dark">
+    <div className="min-h-screen overflow-x-hidden selection:bg-cafe-blue-soft selection:text-cafe-brown-dark">
       {/* Modal / Lightbox */}
       <AnimatePresence>
         {selectedImg && (
@@ -184,7 +184,7 @@ export default function App() {
       </header>
 
       {/* About Section */}
-      <section id="o-nas" className="section-padding grid lg:grid-cols-2 gap-20 items-center">
+      <section id="o-nas" className="section-padding grid lg:grid-cols-2 gap-20 items-center overflow-hidden">
         <motion.div {...fadeIn}>
           <div className="mb-8 flex gap-4 text-cafe-blue-accent">
             <Coffee size={32} />
@@ -301,7 +301,7 @@ export default function App() {
 
       {/* Contact Section */}
       <section id="kontakt" className="section-padding">
-        <div className="bg-white rounded-[3rem] md:rounded-[6rem] p-8 md:p-20 shadow-2xl border-b-[12px] md:border-b-[16px] border-cafe-blue-soft grid lg:grid-cols-2 gap-12 md:gap-16 relative">
+        <div className="bg-white rounded-[3rem] md:rounded-[6rem] p-8 md:p-20 shadow-2xl border-b-[12px] md:border-b-[16px] border-cafe-blue-soft grid lg:grid-cols-2 gap-12 md:gap-16 relative overflow-hidden">
           {/* Decorative shapes */}
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-cafe-blue-soft/20 rounded-full blur-3xl opacity-60 pointer-events-none" />
           
